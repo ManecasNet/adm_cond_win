@@ -1,0 +1,2 @@
+reportlab>=4.0   # boletos em PDF
+openpyxl>=3.1    # exportação .xlsx
